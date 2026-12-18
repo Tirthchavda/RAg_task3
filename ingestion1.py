@@ -3,7 +3,7 @@ from langchain_text_splitters import RecursiveCharacterTextSplitter
 from langchain_openai import OpenAIEmbeddings
 from pymongo import MongoClient
 
-api_key = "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"
+api_key = ""
 
 
 loader = PyPDFLoader("mehsana_itinerary.pdf") 
@@ -15,7 +15,7 @@ print(docs)
 
 embeddings = OpenAIEmbeddings(api_key=api_key)
 
-client = MongoClient("mongodb+srv://tcpro728_db_user:tirthchavda@cluster0.c6lotzb.mongodb.net/?appName=Cluster0", tlsAllowInvalidCertificates =True)
+client = MongoClient("", tlsAllowInvalidCertificates =True)
 
 db = client["smmpisr"]
 collection = db["pdfDoc"]
